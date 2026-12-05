@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T08:49:03+00:00",
+  "generated_at": "2026-12-05T21:09:43+00:00",
   "sources": [
     {
       "ok": false,
       "count": 0,
-      "elapsed_ms": 16643,
+      "elapsed_ms": 18416,
       "error": "no items parsed",
       "last_ok": null,
       "note": "Google News RSS 四语种",
@@ -40,7 +40,7 @@
     {
       "ok": true,
       "count": 0,
-      "elapsed_ms": 422,
+      "elapsed_ms": 394,
       "error": "pytrends 429/不可用，已优雅降级",
       "last_ok": null,
       "note": "Google Trends（pytrends）— 已降级",
